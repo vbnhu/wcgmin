@@ -202,7 +202,14 @@ try
          end
       end
    end
-catch %#ok<CTCH>
+catch er
+	if strcmp(er.identifier, 'MATLAB:UndefinedFunction')
+		% A missing function is an API/installation problem, never the
+		% degenerate zero-gain case this catch is meant to absorb.
+		rethrow(er);
+	end
+	warning('wcgmin:onepiterFailed', ...
+		'Power iteration failed (%s). Returning a zero perturbation.', er.message);
    Delta = [];
    nb = size(blk,1);
    DeltaCell = cell(nb,1);

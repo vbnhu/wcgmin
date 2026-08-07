@@ -22,7 +22,7 @@ elseif nargin==3
 elseif nargin==4
    mMXGAIN = [];
    aMXGAIN = [];
-elseif nargin==4
+elseif nargin==5
    aMXGAIN = [];
 end
 
