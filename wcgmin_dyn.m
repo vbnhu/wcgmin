@@ -36,7 +36,7 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
             end
             break;
         end 
-        [Kt, g_syn] = synthesise(sys, Kt, Dr_ss, Dc_ss, g_sqrt, g_fit, opt);
+        [Kt, g_syn] = synthesise(sys, Kt, Dr_ss, Dc_ss, g_sqrt, g_fit, iter_cnt, opt);
         if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
                 fprintf('wcg. syn.: %.4f\n', g_syn);
         end        
@@ -66,12 +66,16 @@ function [Dr_frd, Dc_frd, Dr_ss, Dc_ss, g_fit, g_grid, sens] = analyse(sys, Kt, 
 			end
     catch er_anal
         if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
-            fprintf(['analysis attempt failed: ', er_anal.message, '\n']);
+            loc = '';
+            if ~isempty(er_anal.stack)
+                loc = sprintf(' (in %s, line %d)', er_anal.stack(1).name, er_anal.stack(1).line);
+            end
+            fprintf('analysis attempt failed: %s%s\n', er_anal.message, loc);
         end
 %         if iter_cnt > 2
 %             rethrow(er_anal);
 %         end
-        if ~exist('g_syn')
+        if iter_cnt <= 1 % first attempt: fall back to identity scales
             Dr_ss = repmat(eye(nz), 1, 1, nmodels(M));
             Dc_ss = repmat(eye(nw), 1, 1, nmodels(M));
             Dr_frd = Dr_ss;
@@ -91,7 +95,7 @@ function [Dr_frd, Dc_frd, Dr_ss, Dc_ss, g_fit, g_grid, sens] = analyse(sys, Kt, 
     g_fit = max(g_fit(:));
 end
 
-function [Kt, g_syn] = synthesise(sys, Kt, Dr_ss, Dc_ss, g_sqrt, g_fit, opt)
+function [Kt, g_syn] = synthesise(sys, Kt, Dr_ss, Dc_ss, g_sqrt, g_fit, iter_cnt, opt)
     M = components(sys, Kt);
     if isfinite(g_fit)
        g_init = g_fit;

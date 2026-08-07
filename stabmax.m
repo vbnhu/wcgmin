@@ -61,7 +61,9 @@ function [K, m, info] = stabmax(sys, Kt, opt)
         
         if (m_grid >= m_min && m_fit >= m_min) || m_grid < (1 + opt.IterTerminateTol) * m_prev || iter_cnt >= opt.MaxIter
             m = m_grid;
-            fprintf('\n');
+            if ~strcmp(opt.Display, 'off')
+                fprintf('\n');
+            end
             break;
         end
         
@@ -74,21 +76,5 @@ function [K, m, info] = stabmax(sys, Kt, opt)
     if m > m_max
         [K, m, g] = reduce_stab_marg(M, Kt, Dr_ss, Dc_ss, m_max, opt);
         fprintf('\treducing stab. marg. ...\n final stab. marg.: %.4f with wcg. %.4f\n', m, g);
-    end
-%     print_sol_check(sys, K, m);
-end
-
-function print_sol_check(sys, K, m)
-    if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting') || strcmp(opt.Display, 'final')
-        stab_marg = robstab(lft(sys, K));
-        fprintf('robstab: [%.4f, %.4f], design: %.4f\t', stab_marg.LowerBound, stab_marg.UpperBound, m);
-        if m >= (1 - 1e-2) * stab_marg.LowerBound && m <= (1 + 1e-2) * stab_marg.UpperBound
-            fprintf(':)');
-        elseif m < stab_marg.LowerBound
-            fprintf(':|');
-        else
-            fprintf(':(');
-        end
-        fprintf('\n');
     end
 end

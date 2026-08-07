@@ -54,7 +54,7 @@ function [Dr_frd, Dc_frd, g, sens, smu] = wcgmin_dyn_anal(cl_ss, blk_str, opt)
 %     sens = sens1;    
     norm_frd = hinfnorm(close_wcg_min_loop(cl_frd, [], Dr_frd, Dc_frd, sqrt(g)), opt.HinfnormTol);
     if norm_frd > 1 || norm_frd < 0.99
-        error('The soulution to the mu-analysis is incorrect.');
+        error('The solution to the mu-analysis is incorrect.');
     end
 end
 

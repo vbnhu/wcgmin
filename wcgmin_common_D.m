@@ -87,6 +87,11 @@ end
 
 function [Kt, g_anal_ub, g_anal_lb, wcunc] = analyse(sys, Kt, unc_set, unc_names, dyn_unc_names, unc_nom, cnt, opt)
     g_inf = 1e5;
+    % defaults for when the initial analysis is skipped (cnt == 0 and
+    % UseInitK == false): unknown bounds, nominal uncertainty sample
+    g_anal_lb = 0;
+    g_anal_ub = inf;
+    wcunc = unc_nom;
     if cnt > 0 || opt.UseInitK
         K = getValue(Kt);
         cl_unc = lft(sys, K);
@@ -117,8 +122,8 @@ function [Kt, g_anal_ub, g_anal_lb, wcunc] = analyse(sys, Kt, unc_set, unc_names
     end    
 end
 
-function ans = eval_term_cond(g_syn, g_anal_lb, g_anal_ub, g_anal_ub_prev, cnt, wcunc, opt)
-    ans = cnt >= opt.MaxIter...
+function answer = eval_term_cond(g_syn, g_anal_lb, g_anal_ub, g_anal_ub_prev, cnt, wcunc, opt)
+    answer = cnt >= opt.MaxIter...
         || (cnt > 0 && isempty(fieldnames(wcunc)))...
         || (is_in_interval(g_syn, [g_anal_lb, g_anal_ub], opt.IterTerminateTol)...
             && g_anal_ub >= (1 - opt.IterTerminateTol) * g_anal_ub_prev...
