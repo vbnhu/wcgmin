@@ -87,3 +87,53 @@ for k=1:bidx.repcomp.num
    korig = bidx.repcomp.origloc(k);
    PertData{korig} = pertrepcomp(k);
 end
+
+
+function WCP = getWorstCasePerturbation(B,muB,PertData,freq)
+	% Reconstructs worst-case block values from output of MUSSV. 
+	% This function takes the block vector B, the MUSSV block description  
+	% MUB, the worst-case perturbations PERTDATA, and optionally the 
+	% frequency point FREQ (used to construct worst-case to construct 
+	% worst-case values for ULTIDYN blocks). PERTDATA is either a block-
+	% diagonal matrix of block values (see MUSSVUNWRAP) or a cell vector
+	% of block values (see WCGBNB). This function can be used in batch 
+	% mode by specifying a 3D array PERTDATA and a vector of frequencies 
+	% FREQ. If NS=SIZE(PERTDATA,3), WCP is a NS-by-1 struct array with 
+	% fields named after the blocks and containing the worst-case values 
+	% for each block (matrix for static blocks, ltipack.ssdata for 
+	% ULTIDYN blocks).
+	%
+	% Note: Assumes the blocks are sorted with sortBlocks.
+	nblk = numel(muB.BlkInfo);
+	ns = size(PertData,3);
+	WCP = cell2struct(cell(nblk,ns),{muB.BlkInfo.BlockName},1);
+	CellFlag = iscell(PertData);
+	% Create BSIDX so that B(BSIDX(k)) is the "first" instance of 
+	% the k'th block (BSidx(k) is not equal to k because of repeated 
+	% blocks).
+	BSidx = cumsum([1 muB.BlkInfo.NCopies]);  % (NBLK+1)-by-1
+	for k=1:nblk
+		Bk = B(BSidx(k));      % normalized LFTBlockWrapper
+		BlockData = Bk.getBlockList{1}; % original atom (ureal, ucomplex, ultidyn)
+		BlockName = BlockData.Name;
+		DynamicFLag = isa(BlockData,'DynamicSystem');
+		% Get perturbation values for this block
+		if CellFlag
+			 % WCGBNB format
+			 nprt = PertData(k,:);
+		else
+			 % MUSSV format
+			 szD = iosize(BlockData);
+			 nprt = PertData(muB.BlkInfo(k).RowStart:muB.BlkInfo(k).RowStart+szD(1)-1,...
+					muB.BlkInfo(k).ColStart:muB.BlkInfo(k).ColStart+szD(2)-1,:);
+		end
+		for ct=1:ns
+			 if CellFlag
+					prt = nprt{ct};
+			 else
+					prt = nprt(:,:,ct);
+			 end
+			 % Un-normalize perturbation
+			 WCP(ct).(BlockName) = evalInverseBlockTransform(Bk,prt);
+		end
+	end
