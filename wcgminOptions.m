@@ -57,6 +57,17 @@ classdef wcgminOptions
 	% rngSeed              Sets the seed for the rng command executed at the
 	%                      start of the iteration.
 	%
+	% DScalingOrder        Fixed order for the D-scale fit in the stability
+	%                      maximisation (default = []). When empty, orders
+	%                      0 to MaxDScalingOrder are tried.
+	%
+	% MaxDScalingOrder     Maximum order to be used when fitting a scalar
+	%                      D-scale in the stability maximisation
+	%                      (default = 5).
+	%
+	% DScalingBackoff      Accepted relative stability-margin degradation
+	%                      of the D-scale fit (default = 1e-2).
+	%
 	% systuneOptions       Options to be passed to systune (default =
 	%                      systuneOptions('RandomStart', 10, 'UseParallel',
 	%                      false, 'Display', 'off')).
@@ -77,6 +88,9 @@ properties
 	NBasisFuns = []	
 	IterTerminateTol = 1e-2
 	HinfnormTol = 1e-4;
+	DScalingOrder = []
+	MaxDScalingOrder = 5
+	DScalingBackoff = 1e-2
 	StabilityMarginInterval = [1, 2]
 	UseParallel = false
 	systuneOptions = systuneOptions('RandomStart', 10, 'Display', 'off')
@@ -88,21 +102,24 @@ end
 
 methods
 	function obj = wcgminOptions(varargin)
-		cnt = 1;
-		isarg = @(str)(~isempty(find(strcmp(varargin, str))));
-		while cnt < nargin
+		if mod(numel(varargin), 2) ~= 0
+			error('wcgmin:oddOptionArgs', ...
+				'Options must be given as name-value pairs.');
+		end
+		isarg = @(str)(~isempty(find(strcmp(varargin, str), 1)));
+		for cnt = 1 : 2 : numel(varargin)
 			opt_name = varargin{cnt};
-			try                            
+			try
 				obj.(opt_name) = varargin{cnt + 1};
 			catch er
 				if strcmp(er.identifier, 'MATLAB:noPublicFieldForClass')
-						error('Unknown oprion "%s" for the command "wcgmin".', opt_name);
+					error('wcgmin:unknownOption', ...
+						'Unknown option "%s" for the command "wcgmin".', opt_name);
 				else
-						throw(er);
+					throw(er);
 				end
 			end
-			cnt = cnt + 2;
-		end        
+		end
 		if isarg('DScalingOrder') && isarg('MaxDScalingOrder') && ~isempty(obj.DScalingOrder)
 			warning('The option MaxDScalingOrder will be ignored, because DScalingOrder was specified.');
 		end

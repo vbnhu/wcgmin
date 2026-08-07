@@ -5,14 +5,12 @@ clc
 clear
 close all
 
-test_path = which(mfilename);
-path_parts = strsplit(test_path, '/');
-test_dir = strjoin([path_parts(1 : end - 1), 'test_reports'], '/');
+test_dir = fullfile(fileparts(which(mfilename)), 'test_reports');
 cd(test_dir);
 
 warning('on');
 warning('backtrace', 'off'); % file links screw up the report
-date = strrep(char(datetime), ' ', '_');
+date = char(datetime('now', 'Format', 'yyyy-MM-dd_HH-mm-ss')); % no ':' (illegal on Windows)
 report_filename = ['test_report_', date, '.txt'];
 diary(report_filename);
 results = [];

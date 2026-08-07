@@ -57,7 +57,12 @@ end
 function [M, Delta, ny, nu, nxK] = provide_collected_examle(ex_no)
 	nxKs = [2, 1, 4, 3, 5, 1, 4, 2, 2, 2, 1, 3, 1, 2, 3, 4, 4, 3, 1, 2, 1, 3, 4, 4, 3, 1, 3, 4, 2, 5, 1];
 	nxK = nxKs(ex_no);
-	load(['wcgmin_/examples/example', num2str(ex_no)]);
+	data = load(fullfile(fileparts(mfilename('fullpath')), 'examples', ...
+		['example', num2str(ex_no)]));
+	blk = data.blk;
+	P = data.P;
+	ny = data.ny;
+	nu = data.nu;
 	Nblk = size(blk,1);
 	Delta = [];
 	Nr = 0;
