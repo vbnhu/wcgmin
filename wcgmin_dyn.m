@@ -75,22 +75,20 @@ function [Dr_frd, Dc_frd, Dr_ss, Dc_ss, g_fit, g_grid, sens] = analyse(sys, Kt, 
 %         if iter_cnt > 2
 %             rethrow(er_anal);
 %         end
-        if iter_cnt <= 1 % first attempt: fall back to identity scales
-            Dr_ss = repmat(eye(nz), 1, 1, nmodels(M));
-            Dc_ss = repmat(eye(nw), 1, 1, nmodels(M));
-            Dr_frd = Dr_ss;
-            Dc_frd = Dc_ss;
-            g_fit = inf;
-            g_grid = g_fit;
-            sens = [];
-        else
-            [K, m, ~] = stabmax(sys, Kt, opt);
-            if m < 1
-                error('The stability margin is %.4f < 1, worst-case gain minimisation is impossible.', m);
-            end
-            Kt = setValue(Kt, K);                
-        end
-    end        
+        % fall back to identity scales and an unknown gain so that the
+        % iteration can continue with the next synthesis step. (An earlier
+        % recovery idea ran stabmax here, but it left every output of this
+        % function unassigned and its stabilised controller was discarded
+        % because analyse does not return Kt; a working recovery needs a
+        % restructuring - see the review notes.)
+        Dr_ss = repmat(eye(nz), 1, 1, nmodels(M));
+        Dc_ss = repmat(eye(nw), 1, 1, nmodels(M));
+        Dr_frd = Dr_ss;
+        Dc_frd = Dc_ss;
+        g_fit = inf;
+        g_grid = g_fit;
+        sens = [];
+    end
     g_grid = max(g_grid(:));
     g_fit = max(g_fit(:));
 end
