@@ -1,0 +1,1726 @@
+## Test case with example no. 1 ############################
+Starting parallel pool (parpool) using the 'Processes' profile ...
+Connected to the parallel pool (number of workers: 8).
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 5.2073
+2. wcg. anal.: 4.8422 (3.0930)	wcg. syn.: 1.1273
+3. wcg. anal.: 1.1301 (1.0813)	wcg. syn.: 1.0436
+4. wcg. anal.: 1.0484 (1.0420)	wcg. syn.: 1.0314
+5. wcg. anal.: 1.0555 (1.0296)	wcg. syn.: 1.0300
+6. wcg. anal.: 1.0358 (1.0286)	
+
+1. wcg. syn.: 1.0286	 wcg. anal.: [1.0272, 1.0292]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 2 ############################
+inital wcg. anal.: [19.5391, 19.5809]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5599
+2. wcg. anal.: 18.8392 (18.8351)	wcg. syn.: 15.7851
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+3. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5593
+4. wcg. anal.: 18.8435 (18.8379)	wcg. syn.: 15.7238
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+5. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5617
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+6. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5625
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+7. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5586
+8. wcg. anal.: 18.8439 (18.8396)	wcg. syn.: 15.8104
+9. wcg. anal.: 13.5760 (13.5302)	wcg. syn.: 8.1845
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+10. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5583
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+11. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5611
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+12. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5588
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+13. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5584
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+14. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5586
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+15. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5580
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+16. wcg. anal.: Inf (Inf)	wcg. syn.: 19.5624
+17. wcg. anal.: 18.8466 (18.8414)	wcg. syn.: 15.7511
+18. wcg. anal.: 13.4942 (13.4486)	wcg. syn.: 8.1901
+19. wcg. anal.: 5.8672 (4.1125)	wcg. syn.: 5.2347
+20. wcg. anal.: 4.8722 (2.0293)	wcg. syn.: 4.8637
+21. wcg. anal.: 4.6836 (1.8572)	wcg. syn.: 4.6820
+22. wcg. anal.: 5.0230 (1.7785)	wcg. syn.: 5.0129
+23. wcg. anal.: 5.0295 (1.9240)	
+final: 22. wcg. anal: 1.7785
+
+1. wcg. syn.: 1.7785	 wcg. anal.: [1.7785, 1.7826]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 3 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.3328 (7.6768)	wcg. syn.: 2873.6642
+2. wcg. anal.: 37.8589 (11.7005)	
+final: 1. wcg. anal: 7.6768
+
+1. wcg. syn.: 7.6768	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 4 ############################
+inital wcg. anal.: [10.3795, 10.4022]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 37.7152 (10.3673)	wcg. syn.: 2.6247
+2. wcg. anal.: 5.1288 (2.4308)	wcg. syn.: 4.7283
+3. wcg. anal.: 4.7310 (2.4308)	
+final: 2. wcg. anal: 2.4308
+
+1. wcg. syn.: 2.4308	 wcg. anal.: [2.4306, 2.4356]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 5 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.5781
+2. wcg. anal.: 1.7399 (1.5755)	wcg. syn.: 1.4764
+3. wcg. anal.: 1.5995 (1.4650)	wcg. syn.: 1.4054
+4. wcg. anal.: 1.5352 (1.4005)	wcg. syn.: 1.3546
+5. wcg. anal.: 1.4892 (1.3516)	wcg. syn.: 1.2550
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+6. wcg. anal.: 2.6473 (1.2521)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 1.3153
+7. wcg. anal.: 1.4461 (1.3117)	
+final: 6. wcg. anal: 1.2521
+
+1. wcg. syn.: 1.2521	 wcg. anal.: [1.2514, 1.2541]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 6 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 51.0732 (51.2743)	wcg. syn.: 3079.2693
+2. wcg. anal.: 104.1970 (90.7668)	
+final: 1. wcg. anal: 51.2743
+
+1. wcg. syn.: 51.2743	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 7 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 10.5093
+2. wcg. anal.: 10.0180 (10.0096)	wcg. syn.: 5.1682
+3. wcg. anal.: 4.8194 (4.8174)	wcg. syn.: 3.3868
+4. wcg. anal.: 3.3412 (3.3259)	wcg. syn.: 3.2609
+5. wcg. anal.: 3.2685 (3.2603)	wcg. syn.: 3.0742
+6. wcg. anal.: 3.0753 (2.9668)	wcg. syn.: 1.4483
+7. wcg. anal.: 1.4452 (1.4406)	wcg. syn.: 1.3599
+8. wcg. anal.: 1.3622 (1.3604)	wcg. syn.: 1.3516
+9. wcg. anal.: 1.3596 (1.3520)	
+
+1. wcg. syn.: 1.3520	 wcg. anal.: [1.3510, 1.3539]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 8 ############################
+inital wcg. anal.: [54.9981, 55.8458]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. wcg. syn.: 0.6314	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+2. wcg. syn.: 0.9009	 wcg. anal.: [1.0515, 1.0533]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+3. wcg. syn.: 0.9564	 wcg. anal.: [1.0714, 1.0736]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+4. wcg. syn.: 0.9961	 wcg. anal.: [0.9961, 0.9981]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+5. wcg. syn.: 0.9961	 wcg. anal.: [0.9961, 0.9981]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 4. wcg. anal: 0.9981
+
+
+## Test case with example no. 9 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. wcg. syn.: 1.7036	 wcg. anal.: [2.2901, 6.7938]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+2. wcg. syn.: 1.8507	 wcg. anal.: [2.4760, 5.4660]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+3. wcg. syn.: 1.9508	 wcg. anal.: [2.1905, 5.6207]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+4. wcg. syn.: 2.0166	 wcg. anal.: [2.0166, 4.9995]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+5. wcg. syn.: 2.0164	 wcg. anal.: [2.0186, 8.3344]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 4. wcg. anal: 4.9995
+
+
+## Test case with example no. 10 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. wcg. syn.: 0.7413	 wcg. anal.: [0.9345, 0.9364]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+2. wcg. syn.: 0.7760	 wcg. anal.: [0.7761, 0.7786]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+3. wcg. syn.: 0.7761	 wcg. anal.: [0.7761, 0.7872]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 2. wcg. anal: 0.7786
+
+
+## Test case with example no. 11 ############################
+inital wcg. anal.: [45.4545, 45.5464]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+1. wcg. syn.: 45.4532	 wcg. anal.: [45.4537, 45.5475]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+2. wcg. syn.: 45.4537	 wcg. anal.: [45.4537, 45.5476]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 0. wcg. anal: 45.5464
+
+
+## Test case with example no. 12 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1766
+2. wcg. anal.: 26.9448 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+1. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+2. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+3. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+4. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+5. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+6. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+7. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+8. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+9. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+10. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+11. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+12. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+13. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+14. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.0202 (0.0205)	wcg. syn.: 0.1767
+2. wcg. anal.: 26.9224 (0.1772)	
+final: 1. wcg. anal: 0.0205
+
+15. wcg. syn.: 0.0205	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 13 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 19523.9217 (22399.8419)	wcg. syn.: 0.7529
+2. wcg. anal.: 0.7530 (0.7529)	wcg. syn.: 0.7530
+3. wcg. anal.: 0.7530 (0.7529)	
+
+1. wcg. syn.: 0.7529	 wcg. anal.: [0.9931, 0.9951]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9932 (0.9927)	wcg. syn.: 0.9931
+2. wcg. anal.: 0.9932 (0.9927)	
+
+2. wcg. syn.: 0.9927	 wcg. anal.: [0.9931, 0.9950]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 14 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2399
+2. wcg. anal.: 4.2632 (4.2487)	
+final: 1. wcg. anal: 0.9100
+
+1. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+2. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+3. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+4. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+5. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+6. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+7. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+8. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+9. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+10. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+11. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+12. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+13. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+14. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.9094 (0.9100)	wcg. syn.: 4.2437
+2. wcg. anal.: 4.2417 (4.2417)	
+final: 1. wcg. anal: 0.9100
+
+15. wcg. syn.: 0.9100	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 15 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 150.1344 (141.5944)	wcg. syn.: 99.2994
+2. wcg. anal.: 99.3722 (72.7693)	wcg. syn.: 99.3268
+3. wcg. anal.: 99.3475 (72.9887)	
+final: 2. wcg. anal: 72.7693
+
+1. wcg. syn.: 72.7693	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 140.3559
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 140.3447
+3. wcg. anal.: 140.0345 (140.1718)	wcg. syn.: 139.2852
+4. wcg. anal.: 138.2793 (138.1372)	wcg. syn.: 132.9102
+5. wcg. anal.: 126.8589 (126.3756)	wcg. syn.: 100.4359
+6. wcg. anal.: 99.4253 (88.9682)	wcg. syn.: 99.3175
+7. wcg. anal.: 99.3754 (79.3052)	wcg. syn.: 99.3373
+8. wcg. anal.: 99.3974 (73.3182)	wcg. syn.: 99.3365
+9. wcg. anal.: 99.3739 (97.6665)	
+final: 8. wcg. anal: 73.3182
+
+2. wcg. syn.: 73.3182	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 140.3468
+2. wcg. anal.: 140.0966 (140.5577)	wcg. syn.: 139.6435
+3. wcg. anal.: 139.4163 (139.3236)	
+
+3. wcg. syn.: 139.3236	 wcg. anal.: [139.3543, 139.6592]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 139.4545 (139.3717)	wcg. syn.: 139.0921
+2. wcg. anal.: 139.1038 (139.1058)	
+
+4. wcg. syn.: 139.1058	 wcg. anal.: [139.0595, 139.3598]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 16 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 30.5296 (30.5388)	wcg. syn.: 3.1089
+2. wcg. anal.: 4.7447 (3.0154)	wcg. syn.: 1.8023
+3. wcg. anal.: 4.9805 (1.8019)	wcg. syn.: 1.8034
+4. wcg. anal.: 1.7717 (1.5107)	wcg. syn.: 1.2951
+5. wcg. anal.: 2.6457 (1.2896)	wcg. syn.: 1.2657
+6. wcg. anal.: 1.2664 (1.1974)	wcg. syn.: 1.2558
+7. wcg. anal.: 1.3325 (1.2031)	
+final: 6. wcg. anal: 1.1974
+
+1. wcg. syn.: 1.1974	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 143.6227
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+2. wcg. anal.: 7.2332 (7.1633)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 6.8732
+3. wcg. anal.: 6.8781 (6.7661)	wcg. syn.: 1.6422
+4. wcg. anal.: 2.7700 (1.6286)	wcg. syn.: 1.6340
+5. wcg. anal.: 2.2543 (1.6337)	
+final: 4. wcg. anal: 1.6286
+
+2. wcg. syn.: 1.6286	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 143.6604
+2. wcg. anal.: 82.2868 (74.6565)	wcg. syn.: 6.8417
+3. wcg. anal.: 6.8476 (6.6517)	wcg. syn.: 1.6494
+4. wcg. anal.: 3.5721 (1.6311)	wcg. syn.: 1.6089
+5. wcg. anal.: 2.0578 (1.6059)	wcg. syn.: 1.5474
+6. wcg. anal.: 1.9455 (1.5015)	wcg. syn.: 1.5784
+7. wcg. anal.: 2.3889 (1.5318)	
+final: 6. wcg. anal: 1.5015
+
+3. wcg. syn.: 1.5015	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 143.6411
+2. wcg. anal.: 39.9052 (39.8492)	wcg. syn.: 8.9787
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+3. wcg. anal.: 14.0347 (8.6614)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 7.9069
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+4. wcg. anal.: 1822.8761 (7.8018)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 1820.4190
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+5. wcg. anal.: Inf (Inf)	wcg. syn.: 143.6546
+6. wcg. anal.: 29.6781 (26.9794)	wcg. syn.: 6.1959
+7. wcg. anal.: 6.2021 (5.9976)	wcg. syn.: 1.7531
+8. wcg. anal.: 2.6823 (1.7493)	wcg. syn.: 1.6373
+9. wcg. anal.: 3.2109 (1.6380)	wcg. syn.: 1.6626
+10. wcg. anal.: 1.8961 (1.6576)	
+final: 9. wcg. anal: 1.6380
+
+4. wcg. syn.: 1.6380	 wcg. anal.: [4.3310, 4.3400]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 4.6142 (4.3347)	wcg. syn.: 1.7265
+2. wcg. anal.: 1.8045 (1.7211)	wcg. syn.: 1.6238
+3. wcg. anal.: 3.7765 (1.6229)	wcg. syn.: 1.6729
+4. wcg. anal.: 1.8049 (1.6723)	
+final: 3. wcg. anal: 1.6229
+
+5. wcg. syn.: 1.6229	 wcg. anal.: [2.7941, 2.8275]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 3.9864 (2.7950)	wcg. syn.: 1.6926
+2. wcg. anal.: 1.7391 (1.6841)	wcg. syn.: 1.6412
+3. wcg. anal.: 2.0244 (1.6380)	wcg. syn.: 1.6745
+4. wcg. anal.: 1.6992 (1.6536)	
+final: 3. wcg. anal: 1.6380
+
+6. wcg. syn.: 1.6380	 wcg. anal.: [2.0296, 2.0327]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 2.2228 (2.0302)	wcg. syn.: 1.7070
+2. wcg. anal.: 2.3584 (1.6807)	wcg. syn.: 1.9268
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+3. wcg. anal.: 3.7704 (1.9122)	
+final: 2. wcg. anal: 1.6807
+
+7. wcg. syn.: 1.6807	 wcg. anal.: [2.0208, 2.0515]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 2.3584 (2.0216)	wcg. syn.: 1.9277
+2. wcg. anal.: 1.9636 (1.9221)	wcg. syn.: 1.6573
+3. wcg. anal.: 1.8190 (1.6497)	wcg. syn.: 1.7098
+4. wcg. anal.: 2.0332 (1.7069)	
+final: 3. wcg. anal: 1.6497
+
+8. wcg. syn.: 1.6497	 wcg. anal.: [1.8029, 1.8066]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+1. wcg. anal.: 6.3611 (1.8043)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 5.4972
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 168.5987
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+Warning: Gain goal: Feedback configuration has fixed integrators that cannot be stabilized with available tuning parameters. Make sure these are modeling artifacts rather than physical instabilities.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/systune', '/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m', 365)" style="font-weight:bold">DynamicSystem/systune</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/control/ctrldesign/@DynamicSystem/systune.m',365,0)">line 365</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('check_smu', '/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m', 15)" style="font-weight:bold">check_smu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/check_smu.m',15,0)">line 15</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('compute_D_skewed_mu', '/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m', 34)" style="font-weight:bold">compute_D_skewed_mu</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/skewed-mu/compute_D_skewed_mu.m',34,0)">line 34</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+3. wcg. anal.: 37.6534 (37.4040)	[Warning: Gain goal: Feedback configuration has fixed integrators that cannot be
+stabilized with available tuning parameters. Make sure these are modeling
+artifacts rather than physical instabilities.] 
+wcg. syn.: 8.7398
+4. wcg. anal.: 8.8123 (8.6701)	wcg. syn.: 1.9481
+5. wcg. anal.: 3.0700 (1.9345)	wcg. syn.: 1.9689
+6. wcg. anal.: 2.4883 (1.9625)	
+final: 1. wcg. anal: 1.8043
+
+9. wcg. syn.: 1.8043	 wcg. anal.: [1.8029, 1.8066]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 17 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 142185.4766
+2. wcg. anal.: 16143.1464 (16302.7348)	wcg. syn.: 331.9518
+3. wcg. anal.: 40.0819 (40.0790)	wcg. syn.: 10.7077
+4. wcg. anal.: 23.9934 (10.5573)	wcg. syn.: 23.9934
+5. wcg. anal.: 23.9934 (10.5573)	
+
+1. wcg. syn.: 10.5573	 wcg. anal.: [14.2904, 14.3239]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 62.3642 (14.2925)	wcg. syn.: 39.5324
+2. wcg. anal.: 34.0066 (33.7509)	
+final: 1. wcg. anal: 14.2925
+
+2. wcg. syn.: 14.2925	 wcg. anal.: [14.2904, 14.3239]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 18 ############################
+inital wcg. anal.: [9179.1352, 9344.3659]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 8966.6601 (8970.6289)	wcg. syn.: 5314.4495
+2. wcg. anal.: 2979.1156 (2976.6240)	wcg. syn.: 219.4937
+3. wcg. anal.: 16.9959 (16.9769)	wcg. syn.: 4.1880
+4. wcg. anal.: 4.1580 (4.1068)	wcg. syn.: 3.7315
+5. wcg. anal.: 4.1874 (3.7314)	wcg. syn.: 3.8473
+6. wcg. anal.: 4.4901 (3.8446)	
+final: 5. wcg. anal: 3.7314
+
+1. wcg. syn.: 3.7314	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 17.7864
+2. wcg. anal.: 5.0933 (5.0947)	wcg. syn.: 4.2093
+3. wcg. anal.: 4.4587 (4.2006)	wcg. syn.: 4.2931
+4. wcg. anal.: 4.3365 (4.2930)	
+final: 3. wcg. anal: 4.2006
+
+2. wcg. syn.: 4.2006	 wcg. anal.: [6.8262, 6.8391]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.8896 (6.8267)	wcg. syn.: 5.1488
+2. wcg. anal.: 5.1613 (5.1419)	wcg. syn.: 5.1367
+3. wcg. anal.: 5.1429 (5.1282)	
+
+3. wcg. syn.: 5.1282	 wcg. anal.: [8.2184, 8.2360]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 8.2485 (8.2187)	wcg. syn.: 5.3123
+2. wcg. anal.: 5.3303 (5.3052)	wcg. syn.: 5.2789
+3. wcg. anal.: 5.2852 (5.2778)	
+
+4. wcg. syn.: 5.2778	 wcg. anal.: [6.8124, 6.8277]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.8175 (6.8127)	wcg. syn.: 5.7387
+2. wcg. anal.: 5.7564 (5.7226)	wcg. syn.: 5.7332
+3. wcg. anal.: 5.7405 (5.7300)	
+final: 2. wcg. anal: 5.7226
+
+5. wcg. syn.: 5.7226	 wcg. anal.: [5.8913, 5.9028]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 5.9005 (5.8923)	wcg. syn.: 5.7684
+2. wcg. anal.: 5.7843 (5.7680)	wcg. syn.: 5.7743
+3. wcg. anal.: 5.7820 (5.7765)	
+final: 2. wcg. anal: 5.7680
+
+6. wcg. syn.: 5.7680	 wcg. anal.: [5.7661, 5.7788]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 5.7843 (5.7680)	wcg. syn.: 5.7778
+2. wcg. anal.: 5.7828 (5.7759)	
+final: 1. wcg. anal: 5.7680
+
+7. wcg. syn.: 5.7680	 wcg. anal.: [5.7661, 5.7788]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 19 ############################
+inital wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5044 (45.4841)	wcg. syn.: 45.4566
+2. wcg. anal.: 45.5138 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+1. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+2. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+3. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+4. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+5. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+6. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+7. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+8. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+9. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+10. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+11. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+12. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+13. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+14. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 45.5045 (45.4841)	wcg. syn.: 45.4568
+2. wcg. anal.: 45.5187 (45.4842)	
+final: 1. wcg. anal: 45.4841
+
+15. wcg. syn.: 45.4841	 wcg. anal.: [45.4545,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 20 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3902
+2. wcg. anal.: 25.3387 (25.2964)	
+final: 1. wcg. anal: 0.8238
+
+1. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+2. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+3. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+4. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+5. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+6. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+7. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+8. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+9. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+10. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+11. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+12. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+13. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+14. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.8238 (0.8238)	wcg. syn.: 25.3899
+2. wcg. anal.: 25.3454 (25.2711)	
+final: 1. wcg. anal: 0.8238
+
+15. wcg. syn.: 0.8238	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 21 ############################
+inital wcg. anal.: [2.1224, 2.1263]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 2.1378
+2. wcg. anal.: 2.1255 (2.1224)	wcg. syn.: 2.1221
+3. wcg. anal.: 2.1243 (2.1224)	
+final: 2. wcg. anal: 2.1224
+
+1. wcg. syn.: 2.1224	 wcg. anal.: [2.1220, 2.1263]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 2.1265 (2.1224)	wcg. syn.: 2.1222
+2. wcg. anal.: 2.1250 (2.1231)	
+final: 1. wcg. anal: 2.1224
+
+2. wcg. syn.: 2.1224	 wcg. anal.: [2.1220, 2.1263]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 0. wcg. anal: 2.1263
+
+
+## Test case with example no. 22 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 5.5645 (5.5533)	wcg. syn.: 77.8241
+2. wcg. anal.: 7076743731219281402140139296941625483625576684329885513750392997534494662347287408223126953629995585666645286546672531275776.0000 (77.7456)	
+final: 1. wcg. anal: 5.5533
+
+1. wcg. syn.: 5.5533	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 5.5645 (5.5533)	wcg. syn.: 77.6984
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 1.2205
+3. wcg. anal.: 111127498850774743834259018944691097252984080261663047523089409801502951617549647837526877497980930962001775783426402549760.0000 (1.2200)	[Warning: Current or nominal value of this model may be improper or infinite due
+to singular algebraic loops.] 
+wcg. syn.: 3627249831778792248509436851048867359749255314131225410829588214380478381312619341573999374106624.0000
+4. wcg. anal.: 8.3251 (8.3218)	
+final: 3. wcg. anal: 1.2200
+
+2. wcg. syn.: 1.2200	 wcg. anal.: [1.3663, 1.3688]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 111127498850774743834259018944691097252984080261663047523089409801502951617549647837526877497980930962001775783426402549760.0000 (1.3667)	[Warning: Current or nominal value of this model may be improper or infinite due
+to singular algebraic loops.] 
+wcg. syn.: 3627249831778792248509436851048867359749255314131225410829588214380478381312619341573999374106624.0000
+2. wcg. anal.: 739.0824 (738.6937)	
+final: 1. wcg. anal: 1.3667
+
+3. wcg. syn.: 1.3667	 wcg. anal.: [1.3663, 1.3688]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 23 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.1681
+2. wcg. anal.: 18.8068 (12.3914)	
+final: 1. wcg. anal: 7.6691
+
+1. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+2. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+3. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+4. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+5. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+6. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+7. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+8. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+9. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+10. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+11. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+12. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+13. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+14. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 6.5447 (7.6691)	wcg. syn.: 2657.8102
+2. wcg. anal.: 232.2305 (233.4914)	
+final: 1. wcg. anal: 7.6691
+
+15. wcg. syn.: 7.6691	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 24 ############################
+inital wcg. anal.: [28.6162, 28.6871]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 18.3361 (18.3363)	wcg. syn.: 11.2033
+2. wcg. anal.: 8.6630 (7.2770)	wcg. syn.: 7.3276
+3. wcg. anal.: 25.6643 (4.5436)	wcg. syn.: 14.7666
+4. wcg. anal.: 12.1529 (12.0001)	
+final: 3. wcg. anal: 4.5436
+
+1. wcg. syn.: 4.5436	 wcg. anal.: [11.8485, 11.8729]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 25.6643 (11.8558)	wcg. syn.: 14.7703
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5205
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+3. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5191
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+4. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5193
+5. wcg. anal.: 28.9921 (28.9153)	wcg. syn.: 25.9055
+6. wcg. anal.: 24.2886 (23.9984)	wcg. syn.: 22.2962
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+7. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5186
+8. wcg. anal.: 28.9326 (28.9098)	wcg. syn.: 28.0146
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+9. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5183
+10. wcg. anal.: 28.9161 (28.9090)	wcg. syn.: 27.6131
+11. wcg. anal.: 26.5788 (26.5191)	wcg. syn.: 24.6144
+12. wcg. anal.: 24.3691 (23.1834)	wcg. syn.: 19.2991
+13. wcg. anal.: 16.2334 (14.5962)	wcg. syn.: 14.4956
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+14. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5253
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+15. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5194
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+16. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5199
+17. wcg. anal.: 28.9557 (28.9103)	wcg. syn.: 26.3293
+18. wcg. anal.: 24.6329 (24.6145)	wcg. syn.: 18.2004
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+19. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5191
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+20. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5181
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+21. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5236
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+22. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5218
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+23. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5210
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+24. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5182
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+25. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5188
+26. wcg. anal.: 28.9120 (28.9094)	wcg. syn.: 27.0626
+27. wcg. anal.: 25.9960 (25.6979)	wcg. syn.: 24.9161
+28. wcg. anal.: 22.8911 (22.5290)	wcg. syn.: 20.4430
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+29. wcg. anal.: Inf (Inf)	wcg. syn.: 29.5273
+30. wcg. anal.: 29.2394 (28.9175)	wcg. syn.: 23.4061
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+31. wcg. anal.: Inf (Inf)	
+final: 1. wcg. anal: 11.8558
+
+2. wcg. syn.: 11.8558	 wcg. anal.: [11.8485, 11.8729]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 25 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 7.2950
+2. wcg. anal.: 7.3008 (7.2952)	wcg. syn.: 2.4963
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+3. wcg. anal.: Inf (Inf)	wcg. syn.: 7.2952
+4. wcg. anal.: 5.8445 (5.8428)	wcg. syn.: 3.4653
+5. wcg. anal.: 3.4678 (3.4654)	wcg. syn.: 3.2740
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+6. wcg. anal.: Inf (Inf)	wcg. syn.: 7.2951
+7. wcg. anal.: 7.2991 (7.2936)	wcg. syn.: 2.6764
+8. wcg. anal.: 5.0055 (2.6801)	wcg. syn.: 4.3399
+9. wcg. anal.: 4.2728 (4.2793)	
+final: 8. wcg. anal: 2.6801
+
+1. wcg. syn.: 2.6801	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 7.9957
+2. wcg. anal.: 8.9008 (7.1094)	wcg. syn.: 5.6077
+3. wcg. anal.: 11.7170 (5.6076)	wcg. syn.: 11.7170
+4. wcg. anal.: 11.7170 (5.6076)	
+
+2. wcg. syn.: 5.6076	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 7.9959
+2. wcg. anal.: 7.3428 (7.3494)	wcg. syn.: 3.7382
+3. wcg. anal.: 3.7402 (3.7391)	wcg. syn.: 3.2875
+4. wcg. anal.: 7.3468 (3.1708)	wcg. syn.: 6.4165
+5. wcg. anal.: 28.9441 (6.4164)	
+final: 4. wcg. anal: 3.1708
+
+3. wcg. syn.: 3.1708	 wcg. anal.: [4.8684, 23.2875]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 7.3468 (4.8697)	wcg. syn.: 6.4180
+2. wcg. anal.: 10.5787 (6.4207)	
+final: 1. wcg. anal: 4.8697
+
+4. wcg. syn.: 4.8697	 wcg. anal.: [4.8684, 23.2875]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 26 ############################
+inital wcg. anal.: [4.1623, 4.1715]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 4.1868 (4.1749)	wcg. syn.: 4.1781
+2. wcg. anal.: 4.6257 (4.1755)	
+final: 1. wcg. anal: 4.1749
+
+1. wcg. syn.: 4.1749	 wcg. anal.: [4.1623, 4.1715]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 4.1868 (4.1749)	wcg. syn.: 4.1783
+2. wcg. anal.: 4.1650 (4.1749)	
+final: 1. wcg. anal: 4.1749
+
+2. wcg. syn.: 4.1749	 wcg. anal.: [4.1623, 4.1715]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 27 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8724
+2. wcg. anal.: 0.9300 (0.8718)	
+final: 1. wcg. anal: 0.3399
+
+1. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+2. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+3. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+4. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+5. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+6. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+7. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+8. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+9. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+10. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+11. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+12. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+13. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+14. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 0.3387 (0.3399)	wcg. syn.: 0.8749
+2. wcg. anal.: 0.8740 (0.8734)	
+final: 1. wcg. anal: 0.3399
+
+15. wcg. syn.: 0.3399	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 28 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 0.4137
+2. wcg. anal.: 0.1746 (0.1713)	wcg. syn.: 0.0107
+3. wcg. anal.: 0.0118 (0.0106)	wcg. syn.: 0.0076
+4. wcg. anal.: 0.0082 (0.0061)	wcg. syn.: 0.0042
+5. wcg. anal.: 0.0043 (0.0042)	wcg. syn.: 0.0042
+6. wcg. anal.: 0.0031 (0.0040)	wcg. syn.: 0.0042
+7. wcg. anal.: 0.0032 (0.0041)	
+final: 6. wcg. anal: 0.0040
+
+1. wcg. syn.: 0.0040	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.0105
+2. wcg. anal.: 0.3454 (0.3411)	wcg. syn.: 0.0495
+3. wcg. anal.: 0.0496 (0.0478)	wcg. syn.: 0.0258
+4. wcg. anal.: 0.0271 (0.0254)	wcg. syn.: 0.0241
+5. wcg. anal.: 0.0247 (0.0232)	wcg. syn.: 0.0221
+6. wcg. anal.: 0.0235 (0.0219)	wcg. syn.: 0.0212
+7. wcg. anal.: 0.0223 (0.0212)	wcg. syn.: 0.0210
+8. wcg. anal.: 0.0211 (0.0200)	wcg. syn.: 0.0209
+9. wcg. anal.: 0.0216 (0.0206)	
+final: 8. wcg. anal: 0.0200
+
+2. wcg. syn.: 0.0200	 wcg. anal.: [1.1311, 1.1335]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.1356 (1.1318)	wcg. syn.: 0.5967
+2. wcg. anal.: 0.5976 (0.5937)	wcg. syn.: 0.5967
+3. wcg. anal.: 0.5978 (0.5934)	
+
+3. wcg. syn.: 0.5934	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.5713
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 1.5713
+3. wcg. anal.: 1.0500 (1.0449)	wcg. syn.: 0.8520
+4. wcg. anal.: 0.8536 (0.8472)	wcg. syn.: 0.8519
+5. wcg. anal.: 0.8531 (0.8472)	
+final: 4. wcg. anal: 0.8472
+
+4. wcg. syn.: 0.8472	 wcg. anal.: [1.8616, 1.8655]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.8640 (1.8624)	wcg. syn.: 0.9565
+2. wcg. anal.: 0.9573 (0.9553)	wcg. syn.: 0.9561
+3. wcg. anal.: 0.9570 (0.9550)	
+
+5. wcg. syn.: 0.9550	 wcg. anal.: [1.1443, 1.1467]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.1471 (1.1444)	wcg. syn.: 0.9921
+2. wcg. anal.: 0.9934 (0.9903)	wcg. syn.: 0.9923
+3. wcg. anal.: 0.9939 (0.9904)	
+final: 2. wcg. anal: 0.9903
+
+6. wcg. syn.: 0.9903	 wcg. anal.: [1.0610, 1.0638]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.0723 (1.0613)	wcg. syn.: 1.0055
+2. wcg. anal.: 1.0071 (1.0034)	wcg. syn.: 1.0056
+3. wcg. anal.: 1.0067 (1.0031)	
+
+7. wcg. syn.: 1.0031	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.5856
+2. wcg. anal.: 1.2743 (1.2731)	wcg. syn.: 1.0055
+3. wcg. anal.: 1.0068 (1.0038)	wcg. syn.: 1.0057
+4. wcg. anal.: 1.0061 (1.0033)	
+
+8. wcg. syn.: 1.0033	 wcg. anal.: [1.0032, 1.0054]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.0061 (1.0033)	wcg. syn.: 1.0053
+2. wcg. anal.: 1.0068 (1.0038)	
+final: 1. wcg. anal: 1.0033
+
+9. wcg. syn.: 1.0033	 wcg. anal.: [1.0032, 1.0054]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 29 ############################
+inital wcg. anal.: [68.2406, 68.4021]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 50.8771 (46.1249)	wcg. syn.: 5.7823
+2. wcg. anal.: 2.5027 (2.3894)	wcg. syn.: 0.7845
+3. wcg. anal.: 0.8171 (0.7796)	wcg. syn.: 0.7337
+4. wcg. anal.: 0.7350 (0.7338)	wcg. syn.: 0.7334
+5. wcg. anal.: 0.7345 (0.7335)	
+
+1. wcg. syn.: 0.7335	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.8369
+2. wcg. anal.: 1.9227 (1.8216)	wcg. syn.: 1.1039
+3. wcg. anal.: 1.1303 (1.0958)	wcg. syn.: 1.0352
+4. wcg. anal.: 1.0407 (1.0344)	wcg. syn.: 1.0346
+5. wcg. anal.: 1.0377 (1.0349)	
+final: 4. wcg. anal: 1.0344
+
+2. wcg. syn.: 1.0344	 wcg. anal.: [1.4787, 1.4821]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.4834 (1.4807)	wcg. syn.: 1.1490
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 2.1198
+3. wcg. anal.: 2.1921 (2.1194)	wcg. syn.: 1.2450
+4. wcg. anal.: 1.2830 (1.2268)	wcg. syn.: 1.1505
+5. wcg. anal.: 1.1598 (1.1489)	wcg. syn.: 1.1367
+6. wcg. anal.: 1.1387 (1.1366)	wcg. syn.: 1.1348
+7. wcg. anal.: 1.1381 (1.1340)	
+
+3. wcg. syn.: 1.1340	 wcg. anal.: [1.5090, 1.5122]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.5178 (1.5092)	wcg. syn.: 1.2575
+2. wcg. anal.: 1.2982 (1.2476)	wcg. syn.: 1.2643
+3. wcg. anal.: 1.2853 (1.2515)	
+final: 2. wcg. anal: 1.2476
+
+4. wcg. syn.: 1.2476	 wcg. anal.: [1.2469, 1.2487]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.2982 (1.2476)	wcg. syn.: 1.2645
+2. wcg. anal.: 1.2899 (1.2515)	
+final: 1. wcg. anal: 1.2476
+
+5. wcg. syn.: 1.2476	 wcg. anal.: [1.2469, 1.2487]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 30 ############################
+inital wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 2.8827
+2. wcg. anal.: 2.8751 (2.8741)	wcg. syn.: 0.8609
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+3. wcg. anal.: Inf (Inf)	wcg. syn.: 2.8723
+4. wcg. anal.: 2.8697 (2.8692)	wcg. syn.: 0.8608
+5. wcg. anal.: 0.9867 (0.8607)	wcg. syn.: 0.8612
+6. wcg. anal.: 0.8775 (0.8613)	
+final: 5. wcg. anal: 0.8607
+
+1. wcg. syn.: 0.8607	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 3.5981
+2. wcg. anal.: 3.5845 (3.5458)	wcg. syn.: 1.1496
+3. wcg. anal.: 1.2550 (1.1508)	wcg. syn.: 1.1563
+4. wcg. anal.: 1.2180 (1.1569)	
+final: 3. wcg. anal: 1.1508
+
+2. wcg. syn.: 1.1508	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 3.8963
+2. wcg. anal.: 3.8883 (3.8488)	wcg. syn.: 1.2637
+3. wcg. anal.: 1.4186 (1.2659)	wcg. syn.: 1.2777
+4. wcg. anal.: 1.2850 (1.2791)	
+final: 3. wcg. anal: 1.2659
+
+3. wcg. syn.: 1.2659	 wcg. anal.: [2.4868, 2.4919]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 2.5037 (2.4852)	wcg. syn.: 1.3558
+analysis attempt failed: The "Frequency" property of FRD models must be set to a vector of real and finite frequencies. (in frd, line 89)
+2. wcg. anal.: Inf (Inf)	wcg. syn.: 4.0059
+3. wcg. anal.: 3.9982 (3.9541)	wcg. syn.: 1.3555
+4. wcg. anal.: 1.4301 (1.3578)	wcg. syn.: 1.3368
+5. wcg. anal.: 1.3544 (1.3388)	wcg. syn.: 1.3358
+6. wcg. anal.: 22.1222 (1.3365)	
+
+4. wcg. syn.: 1.3365	 wcg. anal.: [1.6637, 1.6674]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 22.1222 (1.6647)	wcg. syn.: 3.5009
+2. wcg. anal.: 3.4822 (3.4467)	
+final: 1. wcg. anal: 1.6647
+
+5. wcg. syn.: 1.6647	 wcg. anal.: [1.6637, 1.6674]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+## Test case with example no. 31 ############################
+inital wcg. anal.: [2.3150, 2.3615]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.0619 (1.0613)	wcg. syn.: 0.1187
+2. wcg. anal.: 0.1189 (0.1188)	wcg. syn.: 0.1132
+3. wcg. anal.: 0.1133 (0.1134)	wcg. syn.: 0.1130
+4. wcg. anal.: 0.1130 (0.1132)	
+
+1. wcg. syn.: 0.1132	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 0.2662
+2. wcg. anal.: 0.2653 (0.2662)	wcg. syn.: 0.2381
+3. wcg. anal.: 0.2356 (0.2342)	wcg. syn.: 0.1452
+4. wcg. anal.: 0.1895 (0.1452)	wcg. syn.: 0.1540
+5. wcg. anal.: 0.1552 (0.1541)	
+final: 4. wcg. anal: 0.1452
+
+2. wcg. syn.: 0.1452	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 1.1164
+2. wcg. anal.: 0.6512 (0.6381)	wcg. syn.: 0.2199
+3. wcg. anal.: 0.2405 (0.2189)	wcg. syn.: 0.2390
+4. wcg. anal.: 0.2617 (0.2388)	
+final: 3. wcg. anal: 0.2189
+
+3. wcg. syn.: 0.2189	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 3.7697
+2. wcg. anal.: 0.8804 (0.8763)	wcg. syn.: 0.3637
+3. wcg. anal.: 0.3725 (0.3636)	wcg. syn.: 0.3633
+4. wcg. anal.: 0.3647 (0.3631)	
+
+4. wcg. syn.: 0.3631	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 15.1686
+2. wcg. anal.: 0.9817 (0.9702)	wcg. syn.: 0.6717
+3. wcg. anal.: 0.6725 (0.6717)	wcg. syn.: 0.6717
+4. wcg. anal.: 0.6895 (0.6715)	
+
+5. wcg. syn.: 0.6715	 wcg. anal.: [ Inf,  Inf]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+Warning: The model M1/M2 is infinite because M2 is rank deficient to working precision.
+> In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('DynamicSystem/mrdivide', '/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m', 62)" style="font-weight:bold"> / </a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/shared/controllib/engine/@DynamicSystem/mrdivide.m',62,0)">line 62</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('close_wcg_min_loop', '/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m', 40)" style="font-weight:bold">close_wcg_min_loop</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/close_wcg_min_loop.m',40,0)">line 40</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('wcgmin_dyn_anal', '/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m', 55)" style="font-weight:bold">wcgmin_dyn_anal</a> (<a href="matlab: opentoline('/Users/balintvanek/wcgmin-review/wcgmin_dyn_anal.m',55,0)">line 55</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('parallel_function>make_general_channel/channel_general', '/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m', 837)" style="font-weight:bold">parallel_function>make_general_channel/channel_general</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/matlab/lang/parallel_function.m',837,0)">line 837</a>)
+In <a href="matlab:matlab.internal.language.introspective.errorDocCallback('remoteParallelFunction', '/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m', 67)" style="font-weight:bold">remoteParallelFunction</a> (<a href="matlab: opentoline('/Applications/MATLAB_R2022b.app/toolbox/parallel/remoteParallelFunction.m',67,0)">line 67</a>)
+analysis attempt failed: The solution to the mu-analysis is incorrect. (in wcgmin_dyn_anal, line 57)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 91.2850
+2. wcg. anal.: 1.9600 (1.9485)	wcg. syn.: 1.6490
+3. wcg. anal.: 1.6439 (1.6414)	wcg. syn.: 1.4262
+4. wcg. anal.: 1.4303 (1.4261)	wcg. syn.: 1.4258
+5. wcg. anal.: 1.4276 (1.4260)	
+
+6. wcg. syn.: 1.4260	 wcg. anal.: [1.6085, 1.6120]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+1. wcg. anal.: 1.6086 (1.6085)	wcg. syn.: 1.5755
+2. wcg. anal.: 172.9345 (1.5766)	wcg. syn.: 91.2971
+3. wcg. anal.: 2.0768 (2.0638)	
+final: 2. wcg. anal: 1.5766
+
+7. wcg. syn.: 1.5766	 wcg. anal.: [1.5754, 1.5793]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+analysis attempt failed: Unable to perform assignment because value of type 'ss' is not convertible to 'double'. (in analyse/parfor%consume_1, line 0)
+1. wcg. anal.: Inf (Inf)	wcg. syn.: 115.4971
+2. wcg. anal.: 2.0796 (2.0666)	wcg. syn.: 1.8347
+3. wcg. anal.: 1.8251 (1.8237)	wcg. syn.: 1.5759
+analysis attempt failed: Unable to perform assignment because value of type 'ss' is not convertible to 'double'. (in analyse/parfor%consume_1, line 0)
+4. wcg. anal.: Inf (Inf)	wcg. syn.: 115.4504
+5. wcg. anal.: 2.0794 (2.0663)	wcg. syn.: 1.8348
+6. wcg. anal.: 1.8251 (1.8237)	wcg. syn.: 1.5754
+analysis attempt failed: Unable to perform assignment because value of type 'ss' is not convertible to 'double'. (in analyse/parfor%consume_1, line 0)
+7. wcg. anal.: Inf (Inf)	wcg. syn.: 115.4966
+8. wcg. anal.: 2.0796 (2.0666)	wcg. syn.: 1.8347
+9. wcg. anal.: 1.8251 (1.8237)	wcg. syn.: 1.5757
+10. wcg. anal.: 173.1475 (1.5757)	wcg. syn.: 91.2968
+11. wcg. anal.: 2.0768 (2.0637)	
+final: 10. wcg. anal: 1.5757
+
+8. wcg. syn.: 1.5757	 wcg. anal.: [1.5754, 1.5793]
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+final: 7. wcg. anal: 1.5793
