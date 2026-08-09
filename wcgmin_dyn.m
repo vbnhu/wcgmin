@@ -10,7 +10,7 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
         return;
     end
     g_sqrt = tunableGain('g_sqrt', sqrt(1));
-    g_best = inf;
+    g_prev = inf;
     stall_cnt = 0;
     iter_cnt = 1;
     info_wcg = [];
@@ -22,17 +22,19 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
             fprintf('wcg. anal.: %.4f (%.4f)\t', g_fit, g_grid);
         end
         % terminate only after two consecutive iterations without
-        % improvement over the best gain found so far: a single bad
-        % synthesis step (systune landing in a poor local optimum) must
-        % not end the iteration
-        if isfinite(g_grid) && g_grid >= (1 - opt.IterTerminateTol) * g_best
+        % improvement relative to the previous iteration: a single bad
+        % synthesis step must not end the iteration, and a descending
+        % trajectory (systune warm-starting its way out of a poor local
+        % optimum over several rounds) must be allowed to continue even
+        % while it is still above the best gain seen so far. The final
+        % controller is the minimum over all iterations either way.
+        if isfinite(g_grid) && g_grid >= (1 - opt.IterTerminateTol) * g_prev
             stall_cnt = stall_cnt + 1;
-        else
+        elseif isfinite(g_grid)
             stall_cnt = 0;
         end
-        g_best = min(g_best, g_grid);
-        if (stall_cnt >= 2 && isfinite(g_best))...
-                || iter_cnt > opt.MaxIterDyn
+        g_prev = g_grid;
+        if stall_cnt >= 2 || iter_cnt > opt.MaxIterDyn
             g_final = min([info_wcg.gain]);
             min_ind = max(find([info_wcg.gain] == g_final));
             K_final = info_wcg(min_ind).K;
@@ -51,25 +53,24 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
             % the synthesis step made the gain worse than the analysed
             % value of the current controller. High-order fitted D-scales
             % can pose a badly conditioned problem to systune; retry once
-            % with identity scales (the plain worst-case gain problem).
+            % with identity scales (the plain worst-case gain problem)
+            % and keep the better of the two attempts. The worse-than-
+            % analysed result is still accepted (never reverted): systune
+            % warm-starts from it and often descends over the following
+            % rounds, and the final min-selection protects the outcome.
             if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
-                fprintf('wcg. syn.: %.4f (rejected, retrying with identity scales)\n', g_syn);
+                fprintf('wcg. syn.: %.4f (worse than analysis, retrying with identity scales)\n', g_syn);
             end
             Dr_eye = ss(eye(size(Dr_ss, 1)));
             Dc_eye = ss(eye(size(Dc_ss, 1)));
             [Kt_retry, g_retry] = synthesise(sys, Kt_prev, Dr_eye, Dc_eye, ...
                 g_sqrt, g_grid, iter_cnt, opt);
-            if g_retry <= g_grid || g_retry < g_syn
+            if g_retry < g_syn
                 Kt = Kt_retry;
                 g_syn = g_retry;
-                if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
-                    fprintf('wcg. syn.: %.4f\n', g_syn);
-                end
-            else
-                Kt = Kt_prev;
-                if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
-                    fprintf('wcg. syn.: %.4f (rejected)\n', g_retry);
-                end
+            end
+            if strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
+                fprintf('wcg. syn.: %.4f\n', g_syn);
             end
         elseif strcmp(opt.Display, 'iter') || strcmp(opt.Display, 'fitting')
                 fprintf('wcg. syn.: %.4f\n', g_syn);
