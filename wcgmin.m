@@ -59,7 +59,20 @@ function [K_final, g_final, info] = wcgmin(sys, Kt, opt)
             break;
         end    
 
-        unc_set = [unc_set; wcunc];
+        % a duplicate worst-case sample means the scenario set has
+        % stopped growing: the current controller is a strong local
+        % optimum that keeps reproducing the same critical point.
+        % Restart the synthesis from a random controller instead of
+        % appending the same scenario again.
+        if is_duplicate_sample(unc_set, wcunc)
+            K0 = getValue(Kt);
+            Kt = setValue(Kt, rss(order(K0), size(K0, 1), size(K0, 2)));
+            if ~strcmp(opt.Display, 'off')
+                fprintf('duplicate worst-case sample; restarting from a random controller\n');
+            end
+        else
+            unc_set = [unc_set; wcunc];
+        end
         plant_arr = usubs(sys, unc_set);
         [Kt, g_syn, info_samples] = wcgmin_dyn(plant_arr, Kt, opt);
         cnt = cnt + 1;    
@@ -169,5 +182,26 @@ function info = save_wcgmin_info(K, info_sample, gain, unc_set, info)
         info = new_info;
     else
         info = [info, new_info];
+    end
+end
+
+function isdup = is_duplicate_sample(unc_set, wcunc)
+    isdup = false;
+    names = fieldnames(wcunc);
+    for kk = 1 : numel(unc_set)
+        if ~isequal(sort(fieldnames(unc_set(kk))), sort(names))
+            continue;
+        end
+        same = true;
+        for jj = 1 : numel(names)
+            if abs(unc_set(kk).(names{jj}) - wcunc.(names{jj})) > 1e-8
+                same = false;
+                break;
+            end
+        end
+        if same
+            isdup = true;
+            return;
+        end
     end
 end
