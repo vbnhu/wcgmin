@@ -2,8 +2,12 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
     if nargin < 3
         opt = wcgminOptions;
     end
-    rng(opt.rngSeed);
-    if isa(sys, 'ss')        
+    % NOTE: no rng(opt.rngSeed) here. wcgmin/wcgmin_common_D seed once at
+    % the start; re-seeding on every call reset the random stream to the
+    % same state in every outer round, so systune's random restarts
+    % explored identical points and the iteration cycled deterministically
+    % in the same local optimum (observed on benchmark example 19).
+    if isa(sys, 'ss')
         [Kt, g_final] = hinfstruct(sys, Kt, opt.hinfstructOptions);
         K_final = Kt;
         info_wcg = struct;
