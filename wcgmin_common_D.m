@@ -77,11 +77,15 @@ function [Kt, Drt, Dct, g_syn, info_samples] = synthesise(plant_arr, Kt, Drt, Dc
     clt.y = 'clt_out';        
     stab_obj = TuningGoal.Gain(clt.u, clt.y, 1);
     perf_obj = TuningGoal.Gain(g_sqrt.u, g_sqrt.y, getValue(g_sqrt));
-    cl = systune(append(g_sqrt, clt), perf_obj, stab_obj, opt.systuneOptions);
+    [cl, ~, gHard] = systune(append(g_sqrt, clt), perf_obj, stab_obj, opt.systuneOptions);
     Kt = setBlockValue(Kt, cl);
     Drt = setBlockValue(Drt, cl);
     Dct = setBlockValue(Dct, cl);
     [~, ~, ~, g_syn] = ssdata(getValue(g_sqrt, cl)^2);    
+    if gHard > 1 + 1e-6
+        % hard goal violated: report an honest failure
+        g_syn = inf;
+    end
     info_samples = [];
 end
 

@@ -12,6 +12,9 @@ function smu = check_smu(cl, Dz, Dw, smu_ref)
     systune_opt.Display = 'off';
     systune_opt.UseParallel = false;
 %     systune_opt.RandomStart = 10;
-    cl = systune(append(sqrt_gamma, clt), soft, hard, systune_opt);
-    [~, ~, ~, smu] = ssdata(getValue(sqrt_gamma, cl)^2);    
+    [cl, ~, gHard] = systune(append(sqrt_gamma, clt), soft, hard, systune_opt);
+    [~, ~, ~, smu] = ssdata(getValue(sqrt_gamma, cl)^2);
+    if gHard > 1 + 1e-6
+        smu = inf;
+    end    
 end

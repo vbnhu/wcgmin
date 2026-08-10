@@ -36,10 +36,15 @@ function [Kt, g] = wcgmin_dyn_syn(M, Kt, Dr_ss, Dc_ss, g_sqrt, opt)
         clt.y = 'clt_out';        
         stab_obj = TuningGoal.Gain(clt.u, clt.y, 1);
         perf_obj = TuningGoal.Gain(g_sqrt.u, g_sqrt.y, getValue(g_sqrt));
-        cl = systune(append(g_sqrt, clt), perf_obj, stab_obj, opt);
+        [cl, ~, gHard] = systune(append(g_sqrt, clt), perf_obj, stab_obj, opt);
 %         K = getValue(Kt, cl);
         Kt = setBlockValue(Kt, cl);
         [~, ~, ~, g] = ssdata(getValue(g_sqrt, cl)^2);
+        if gHard > 1 + 1e-6
+            % the hard stability/small-gain goal is violated: the soft
+            % goal value is meaningless, report an honest failure
+            g = inf;
+        end
     end
     if nargin == 4
     end

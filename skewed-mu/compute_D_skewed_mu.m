@@ -25,8 +25,8 @@ function [Dr, Dc, gain, muub] = compute_D_skewed_mu(cl, blk, gamopt, opt)
 			if ~strcmp(er.message, 'D-scales could not be found.')
 				rethrow(er);
 			else
-				Dr = eye(nz);
-				Dc = eye(nw);
+				Dr = ss(eye(nz)); % ss, not double: the success path returns ss
+				Dc = ss(eye(nw)); % and mixed types break sliced parfor outputs
 				muub = [];
 				gamma = gamopt;
 			end

@@ -31,6 +31,12 @@ function [Dr_frd, Dc_frd, g, sens, smu] = wcgmin_dyn_anal(cl_ss, blk_str, opt)
     %     drp, Dc_frd = Dru \ dcp.
     %   * g is the gain resulting from the optimisation.
 		cl_ss = minreal(cl_ss, [], false);
+		if ~isstable(cl_ss)
+			% frequency-gridded mu says nothing about an internally
+			% unstable interconnection and can report benign values
+			error('wcgmin:unstableSampleLoop', ...
+				'The sampled closed loop is unstable; the mu analysis is not valid.');
+		end
     freq = pick_freq_grid(cl_ss, blk_str, opt);        
     cl_frd = frd(cl_ss, freq);
     n_unc_blks = size(blk_str, 1) - 1;

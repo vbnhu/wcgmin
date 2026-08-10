@@ -10,7 +10,7 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
         return;
     end
     g_sqrt = tunableGain('g_sqrt', sqrt(1));
-    g_prev = inf;
+    g_prev = nan;
     stall_cnt = 0;
     iter_cnt = 1;
     info_wcg = [];
@@ -29,6 +29,9 @@ function [K_final, g_final, info_wcg] = wcgmin_dyn(sys, Kt, opt)
         % while it is still above the best gain seen so far. The final
         % controller is the minimum over all iterations either way.
         if isfinite(g_grid) && g_grid >= (1 - opt.IterTerminateTol) * g_prev
+            stall_cnt = stall_cnt + 1;
+        elseif isinf(g_grid) && isequal(g_prev, inf)
+            % two failed analyses in a row also count as stagnation
             stall_cnt = stall_cnt + 1;
         elseif isfinite(g_grid)
             stall_cnt = 0;
