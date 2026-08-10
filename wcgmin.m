@@ -65,8 +65,17 @@ function [K_final, g_final, info] = wcgmin(sys, Kt, opt)
         % Restart the synthesis from a random controller instead of
         % appending the same scenario again.
         if is_duplicate_sample(unc_set, wcunc)
-            K0 = getValue(Kt);
-            Kt = setValue(Kt, rss(order(K0), size(K0, 1), size(K0, 2)));
+            % randomize only the free parameters so that any block
+            % parametrization (companion, full, ...) is preserved
+            try
+                for fld = {'a', 'b', 'c', 'd'}
+                    blkpar = Kt.(fld{1});
+                    blkpar.Value(blkpar.Free) = randn(nnz(blkpar.Free), 1);
+                    Kt.(fld{1}) = blkpar;
+                end
+            catch
+                % unknown block type: keep the controller as is
+            end
             if ~strcmp(opt.Display, 'off')
                 fprintf('duplicate worst-case sample; restarting from a random controller\n');
             end
