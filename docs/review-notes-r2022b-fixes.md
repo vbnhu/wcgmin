@@ -1,11 +1,11 @@
-# r2022b-fixes branch — review notes for the author
+# r2022b-fixes branch — review notes
 
-Szia Bálint — this branch fixes the bugs found while auditing wcgmin (same treatment as
-the wcunc r2022b-compat and usysfit r2022b-gss branches), repairs the hidden dependency
-on wcunc, and — at Bálint Vanek's request — makes the algorithm actually solve the
-Aguiar/Apkarian/Noll benchmark examples it silently failed on. The commits are small and
-ordered; the second half of the branch contains algorithm-level changes you should
-review as a co-author, not just as a maintainer.
+This branch fixes the bugs found while auditing wcgmin (companion effort to the wcunc
+r2022b-compat and usysfit r2022b-gss branches), makes the repository self-contained,
+and corrects the algorithm so that it solves the Aguiar/Apkarian/Noll benchmark
+examples it previously failed on silently. The commits are small and ordered; the
+second half of the branch contains algorithm-level changes that deserve a closer look
+than the plumbing fixes.
 
 ## Repository/plumbing fixes (commits 1–8)
 
@@ -29,7 +29,7 @@ review as a co-author, not just as a maintainer.
    `Kt`). `pick_freq_grid` NaN/empty grids fixed (the `frdProperties1` deaths).
 6. Smaller: `ans` as output name, display gating, dead `print_sol_check`, typos.
 
-## Algorithm-level fixes (commits 9–13) — please review these closely
+## Algorithm-level fixes (commits 9–13) — the substantive changes
 
 The Apkarian benchmark examples with dynamic uncertainty only ever converged by
 accident: the first inner analysis crashed on older MATLAB, which forced identity
