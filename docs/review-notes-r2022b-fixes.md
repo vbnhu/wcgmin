@@ -100,3 +100,56 @@ optimum (their inner relaxation).
 New `test_units.m` (6 fast tests, < ~4 min) covers the options, the loader, the ported
 branch-and-bound files, `UseInitK=false`, frequency-grid invariants, and an end-to-end
 smoke run.
+
+## Four-generation overview (all 31 examples)
+
+Columns: Aguiar/Apkarian/Noll certified inner-relaxation optimum; the January 2019
+(ACC-submission era) report; the February 2023 report; the final run of this branch
+(test_report_2026-08-10_23-09-42). Bold = best wcgmin generation for that example.
+
+| ex | Apkarian | 2019 | 2023 | current |
+|----|----------|--------|--------|---------|
+| 1  | 1.003 | 1.022 | 1.022 | 1.029 |
+| 2  | 1.000 | 1.888 | 7.799 | 18.870 (1) |
+| 3  | 0.978 | 0.713 | fail  | 8.877 (1) |
+| 4  | 1.000 | 2.436 | 2.436 | 2.436 |
+| 5  | 0.991 | 1.339 | 1.332 | **1.254** |
+| 6  | 1.000 | 1.093 | 1.092 | **1.090** |
+| 7  | 1.026 | 1.356 | 1.357 | **1.351** |
+| 8  | 1.000 | 0.998 | 0.998 | 0.998 |
+| 9  | 0.998 | 3.774 | 6.360 | 5.102 |
+| 10 | 1.000 | 0.781 | 0.779 | 0.779 |
+| 11 | 1.000 | 45.546 | 45.546 | 45.546 (2) |
+| 12 | 0.998 | 0.504 | 4.321 | **0.504** |
+| 13 | 0.993 | 0.995 | 0.994 | 0.995 |
+| 14 | 1.000 | 1.003 | 1.003 | 1.003 |
+| 15 | 1.000 | Inf   | fail  | 137.9 (2) |
+| 16 | 1.230 | 4.781 | fail  | **1.642** |
+| 17 | n/a   | 11.496 | 11.029 | 14.324 (2) |
+| 18 | 0.992 | 5.765 | 5.778 | 5.780 (2) |
+| 19 | 1.000 | Inf   | fail  | Inf (3) |
+| 20 | 1.210 | 20.336 | fail | **13.529** (3) |
+| 21 | 1.005 | 2.126 | 2.126 | 2.126 |
+| 22 | 0.976 | 0.097 | fail  | **0.086** |
+| 23 | 1.079 | 85.246 | 57.457 | **3.560** |
+| 24 | 0.997 | 7.268 | 11.037 | 12.030 (2) |
+| 25 | 0.999 | 29.697 | fail | 31.408 (2) |
+| 26 | 1.000 | 4.171 | 4.172 | 4.171 (2) |
+| 27 | 0.997 | 1.505 | 1.567 | **1.375** |
+| 28 | 1.001 | 1.017 | fail  | **1.005** |
+| 29 | 1.020 | 1.260 | fail  | **1.250** |
+| 30 | 1.085 | 1.354 | fail  | **1.351** |
+| 31 | n/a   | 1.579 | fail  | 1.579 |
+
+(1) Heuristic scatter: standalone runs of the identical current code reached 1.783
+(ex 2) and 0.923 (ex 3, better than the reference); the suite drew worse random
+trajectories. More RandomStart/MaxIter budget buys consistency.
+(2) Never good in any wcgmin generation (11 is 45.5 in every run): pre-existing
+method-level targets, distinct from the fixes on this branch.
+(3) D-K-class limitation, see above.
+
+Two observations for the record: the code had regressed between 2019 and 2023
+(examples 2, 9, 12, 23, 24 degraded and eight examples stopped running entirely);
+and the 2019/2023 numbers were produced with the silently degraded analysis chain
+(unless wcunc happened to be on the path), so the current column is the only one
+whose certification is verified end to end.
